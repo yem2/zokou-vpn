@@ -13,4 +13,4 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "GenyClient"
-include(":application")
+include(":app")
